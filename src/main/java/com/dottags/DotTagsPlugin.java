@@ -21,7 +21,7 @@ import net.runelite.client.ui.overlay.OverlayManager;
 import net.runelite.client.util.ColorUtil;
 
 @PluginDescriptor(
-	name = "Dot Tags",
+	name = "Dot Inventory Tags",
 	description = "Shift + right-click an item to mark it with a small colored dot",
 	tags = {"inventory", "tag", "dot", "highlight", "marker"}
 )

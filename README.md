@@ -1,8 +1,8 @@
-# Dot Tags
+# Dot Inventory Tags
 
 Tag inventory items with a small colored dot in the corner instead of outlining the whole item.
 
-![Dot Tags in the inventory](preview.png)
+![Dot Inventory Tags in the inventory](preview.png)
 
 ## Usage
 
